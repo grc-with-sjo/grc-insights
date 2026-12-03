@@ -2,7 +2,7 @@
 title: "AIUC-1 certifies the AI agent. The risk still sits in what you let it do."
 issue: 5
 series: feature
-date: 2026-11-24
+date: 2026-12-03
 calendar_date: 2026-11-29
 regions: [GLOBAL, US, CA]
 sectors: [saas, cloud, banking]

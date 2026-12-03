@@ -21,7 +21,7 @@ I like that someone with money on the line is doing the testing. But the certifi
 
 My takeaway: the risk I own starts with the access my team gives that agent. Which systems it can reach, and which actions need a person to approve them, are my settings, not the vendor's certificate.
 
-Part 9 of my weekly series on AI, privacy and cyber rules. Next week: the first monthly issue, on banking. Link in the comments.
+Full issue and sources in the comments.
 
 For each AI agent you've approved, who decided what it's allowed to do?
 
